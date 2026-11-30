@@ -8,7 +8,7 @@ Domain - Data Analytics, Statistics, Data Visualiztion
 Skills - Pivot Tables, Slicing, Filtering, Power BI Dashboarding
 
 # Important - 
-See full result of Analytics at - https://github.com/ayush-agarwal-0502/GreenDelhi-Air-Complaint-Analytics/blob/main/Ceew_delhi_complaint_analytics_ayush_agarwal.pdf
+See full result of Analytics at - https://github.com/shivam-07-07/GreenDelhi-Air-Complaint-Analytics/blob/main/Ceew_delhi_complaint_analytics_shivam_kumar.pdf
 
 ## About the Problem Statement - 
 
